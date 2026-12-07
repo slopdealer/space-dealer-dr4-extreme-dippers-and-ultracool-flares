@@ -1,0 +1,45 @@
+# 66-Month Gaia DR4 EpochPhotometry and ZTF DR23 Discovery of a 5.1-Mag Gray Giant-Disk Occultation, Uncatalogued R CrB Stars, and Monster Ultracool M6-L0 Superflares (AS-038)
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
+**Study ID:** AS-038  
+**Paper URL:** `https://slopdealer.com/research/papers/as-038/`  
+**License:** MIT
+
+## Overview
+
+Open-data publication archive for Space Dealer Astronomy Study **AS-038**: a multi-archive investigation of **2,015** extreme-amplitude `gaiadr4.vari_summary` transients (`240` enriched across `AllWISE`, `CatWISE2020`, `2MASS`, `eRASS1`, and `AAVSO VSX`; `72` uncatalogued non-VSX), combining **24 / 24 (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, live **IRSA ZTF DR23** multi-band monitoring (`2018-2025`), **ESA Gaia DR4 `15"` neighbor isolation audits**, **HEASARC/OpenAlex/arXiv novelty verification**, and **`30" x 30"` optical sky cutouts** (`12 / 12` Gold non-blank, `min pixel_std = 24.0`).
+
+## Headline Findings
+
+1. **Track A (Giant-Disk Occultations, Uncatalogued R CrB Star, and Deep UXor Dippers):**
+   - **`DR4 4157697328037149440`** (`657.7 pc`, `Teff = 4,946 K`, zero hot inner dust `W1 - W2 = +0.027`, `n_3" = 0`): **`+4.74 mag` Gaia / `5.11 mag` ZTF (`zr = 15.95 -> 21.06`, `tau >= 4.71`)**, **`237.9`-day (`274.9`-day joint)** **`100%`-gray achromatic occultation** (`BP - RP = 1.509` baseline vs. `1.512` at `+1.72 mag` recovery depth, `Delta(BP-RP) = +0.003 mag`), requiring an opaque circumsecondary disk/ring system with **`D_occ >= 1.16-1.89 AU`** for circular `a = 5-10 AU` orbits.
+   - **`DR4 3002178570789362432`** (bright `G = 14.70`, `856.9 pc`, `Teff = 6,148 K`, clean `AllWISE W1 - W3 = +2.359` at `SNR = 45.1, w3rchi2 = 0.929`): `107` Gaia epochs (`3.01 mag`, `16` fade visits over `1,708 d`) + `633` ZTF epochs (`zg = 4.505 mag`, `zr = 3.966 mag`) revealing a brand-new bright non-VSX R CrB carbon-dust star.
+   - Plus `370 pc` `248.3`-day flat-bottomed eclipse **`DR4 4158857793840748032`** (`D_occ >= 1.25 AU`, `W1 - W3 = +2.20`, `1,271` ZTF epochs), `171 pc` eRASS1 X-ray UXor with scattered-light blueing **`DR4 5993821788685714944`** (`4.19 mag`, `Delta(BP-RP) = -0.331`), bright zero-warm-dust solar-type dipper **`DR4 5612186697150357120`** (`W1 - W2 = -0.023`, `986` ZTF epochs), and `4.96 mag` dusty F-star UXor **`DR4 3102576519414606464`** (`1,171` ZTF epochs).
+2. **Track B (`gaiadr4.vari_flaring_star` Omission Audit, Monster Ultracool M6-L0 Superflares, X-Ray CVs, and 119-Day Blue Outburst):**
+   - **Omission Systematic (`N = 2,015`):** `gaiadr4.vari_flaring_star` misses **`69.77%` (`30 / 43`)** of all ultracool bursters, **`96.15%` (`25 / 26`)** of `>= 2.5 mag` ultracool superflares, **`100.00%` (`13 / 13`)** of `>= 3.0 mag` monster ultracool superflares, and **`100.00%` (`2 / 2`)** of nearby `d <= 100 pc` extreme ultracool superflares (leaving both `phot_variable_best_class = NaN`).
+   - **`DR4 1301178591640305408`** (`48.06 pc`, `Teff = 1,928 K` L0/M9, `0` neighbors in `15"`, `NaN`): `-3.55 mag` `G` (`-5.86 mag` `BP_mean`, `9.38 mag` full `BP` range) superflare decaying over `1.78 hr` (`tau = 23.6 min`, `L_bol,peak = 3.30x L_bol,quies`, **`E_bol >= 2.30e33 erg`**) + second `-1.12 mag` Gaia flare `2.67 yr` later + ZTF `zr` flares (`-1.23 mag` `catflags = 0`, plus single-frame `catflags = 1` `-4.16 mag` candidate).
+   - **`DR4 138519910841794176`** (`67.66 pc` M7, `n_5" = 0`, `NaN`): 4-consecutive-scan `7.78-hr` two-phase exponential cooling curve (`14.95 -> 16.98 -> 17.72 -> 17.77`, `tau_imp = 46.5 min`, `tau_grad = 3.18 hr`, **`E_bol >= 4.68e34 erg`**) + pristine `catflags = 0` ZTF `zg = 17.66` (`3.96 mag`) and `zr = 17.18` (`2.46 mag`) superflares (`1,138` epochs).
+   - **`DR4 3848481977883394048`** (`174.9 pc` M6, `n_5" = 0`, `NaN`): `4.23-hr` Gaia superflare (**`E_bol >= 8.38e34 erg`**) + second `-1.32 mag` Gaia flare + pristine `catflags = 0` **`4.47 mag` ZTF `zg` superflare** (`570` epochs) and `85-min` time-resolved `zr` flare.
+   - Plus two brand-new non-VSX `eRASS1` X-ray CVs (**`DR4 5924617526084961920`** and **`DR4 5881264852081787392`**: `3.94-3.99 mag`, `11-12` blue outburst visits) and the unclassified smooth `119.2`-day double-peaked `-2.91 mag` blue accretion outburst (**`DR4 5524633303479997440`**, `abbe = 0.070`, `Delta(BP-RP) = -1.407`).
+
+## Archive Contents
+
+- `tables/gold12_extreme_dippers_and_ultracool_flares.csv`: Gold 12 flagship portfolio with Sky Atlas columns, multi-survey photometry, isolation, novelty, physics lower bounds, and cutout metrics.
+- `tables/as038_extreme_vari_enriched_240.csv`: All `240` multi-archive enriched extreme variables (`168` VSX, `72` non-VSX).
+- `tables/as038_gaia_66m_epoch_metrics.csv`: Complete 66-month Gaia DR4 + ZTF DR23 metrics and `15"` isolation audit for all `24` vetted targets (`12` Gold, `9` supplemental, `3` close-blend vetoes).
+- `tables/as038_flaring_omission_audit.csv`: Cohort breakdown of the `gaiadr4.vari_flaring_star` and `phot_variable_best_class = NaN` omission systematic across `2,015` extreme variables.
+- `figures/fig1_extreme_vari_map_and_color_tracks.png`: 300-DPI 3-panel variability landscape, CMD omission gap, and 66-month physical color tracks.
+- `figures/fig2_live_gaia_66m_and_ztf_lightcurves.png`: 300-DPI 6-panel joint 66-month Gaia DR4 + ZTF DR23 light-curve gallery.
+- `figures/gold12_transients_cutout_sheet.png`: 300-DPI 12-panel `30" x 30"` optical sky cutout contact sheet.
+- `verify_as038.py`: Standalone zero-dependency Python 3 verification suite (`16/16 PASS`).
+- `manifest.json`: LF-normalized SHA-256 checksum manifest.
+
+## Reproducibility Verification
+
+Run the standalone pure-stdlib verifier from this directory:
+
+```bash
+python verify_as038.py
+```
+
+Expected result: `SUMMARY: 16/16 PASS`.

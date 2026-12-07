@@ -1,0 +1,67 @@
+{
+  "study_id": "AS-038",
+  "version": "1.0.0",
+  "generated_utc": "2026-12-07T17:48:00Z",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 3053,
+      "sha256": "a8660d7e0ebe447434e912fd35c2ee443a2e2fc3c519a17e7b317040645bbcc7"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 840,
+      "sha256": "513228a7832927666bb850eab065c0a7bf6ac0a9c0147e90fbf7de2431bbcde2"
+    },
+    {
+      "path": "figures/fig1_extreme_vari_map_and_color_tracks.png",
+      "bytes": 1658002,
+      "sha256": "916cfe97aced7fad8f8f5cbfe2610313512d9249cc793e0781a53cd3f185b189"
+    },
+    {
+      "path": "figures/fig2_live_gaia_66m_and_ztf_lightcurves.png",
+      "bytes": 1742601,
+      "sha256": "091ffe3b7b794737a014a3210483b4d1704f73284057f840af6d710489462b39"
+    },
+    {
+      "path": "figures/gold12_transients_cutout_sheet.png",
+      "bytes": 2399733,
+      "sha256": "5584944cf89cb1b4be5a72d29fe8279a4a4160bec5b17eab08c0a007d3b150ee"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5819,
+      "sha256": "8435dd968e1d3b84e727949f0263cbc82976c74751b366078844d0318a6b419a"
+    },
+    {
+      "path": "tables/as038_extreme_vari_enriched_240.csv",
+      "bytes": 262177,
+      "sha256": "da1ec2fbd81aa9515ae59257b05c52931368e746f7eb06e1f7d8cb19af158e88"
+    },
+    {
+      "path": "tables/as038_flaring_omission_audit.csv",
+      "bytes": 2460,
+      "sha256": "c66e188323a2638f7496fac81721aed228e94fd8f6dd083e4d1eed080acef5d8"
+    },
+    {
+      "path": "tables/as038_gaia_66m_epoch_metrics.csv",
+      "bytes": 6250,
+      "sha256": "df4ab657302e46731b038670de425745f680bac9584219e7f12e59f9e424fb53"
+    },
+    {
+      "path": "tables/gold12_extreme_dippers_and_ultracool_flares.csv",
+      "bytes": 11215,
+      "sha256": "1350b77bc0f7a38c695fff9ff5f4633b38d6090efbf3fc359418d5c607ac0907"
+    },
+    {
+      "path": "verify_as038.py",
+      "bytes": 15089,
+      "sha256": "5cfc55d0c484c8a3b2622f5be7a65a15d00a36916257716ebcceb71e9887a6d3"
+    }
+  ]
+}

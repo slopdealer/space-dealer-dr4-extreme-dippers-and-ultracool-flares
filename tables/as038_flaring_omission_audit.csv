@@ -1,0 +1,16 @@
+cohort_id,description,n_total,n_in_vari_flaring_star,n_missed_vari_flaring_star,pct_missed_vari_flaring_star,n_best_class_nan,pct_best_class_nan,n_both_missed_and_nan,pct_both_missed_and_nan,median_range_g,max_range_g,median_trimmed_range_g,median_skewness_g
+ALL_EXTREME_VARI_2015,Complete Gaia DR4 extreme-amplitude vari_summary sample,2015,145,1870,92.8,42,2.08,42,2.08,2.73,8.373,1.851,0.094
+SUBSLICE_DIPPER_OR_POS_SKEW,Positive-skewness dippers / faders (skew_G > +1.5),547,10,537,98.17,5,0.91,5,0.91,2.526,6.417,1.502,2.63
+SUBSLICE_BURSTER_NEG_SKEW,Negative-skewness bursters / flares / CVs (skew_G < -1.5),465,89,376,80.86,37,7.96,37,7.96,3.745,8.373,1.261,-3.482
+EXTREME_BURSTER_AMP_GE_2P5,"Extreme brightening transients (skew_G < -1.5, range_G >= 2.5 mag)",405,42,363,89.63,37,9.14,37,9.14,3.986,8.373,1.429,-3.446
+EXTREME_BURSTER_AMP_GE_3P0,"Monster brightening transients (skew_G < -1.5, range_G >= 3.0 mag)",320,21,299,93.44,18,5.62,18,5.62,4.32,8.373,1.626,-3.387
+ULTRACOOL_BURSTERS_ALL,"Ultracool bursters (Teff < 3000 K or BP-RP > 3.0, skew_G < -1.5)",43,13,30,69.77,16,37.21,16,37.21,2.598,4.755,0.15,-7.39
+ULTRACOOL_BURSTERS_AMP_GE_2P5,"Extreme ultracool superflares (Teff < 3000 K or BP-RP > 3.0, range_G >= 2.5)",26,1,25,96.15,16,61.54,16,61.54,3.053,4.755,0.18,-7.09
+ULTRACOOL_BURSTERS_AMP_GE_3P0,"Monster ultracool superflares (Teff < 3000 K or BP-RP > 3.0, range_G >= 3.0)",13,0,13,100.0,7,53.85,7,53.85,3.748,4.755,0.193,-7.657
+NEARBY_150PC_ULTRACOOL_BURST,"Nearby (d <= 150 pc, plx/err >= 5) ultracool bursters",6,1,5,83.33,3,50.0,3,50.0,2.532,3.64,0.143,-8.31
+NEARBY_100PC_ULTRACOOL_AMP_GE_2P5,Volume-limited (d <= 100 pc) extreme ultracool superflares (range_G >= 2.5),2,0,2,100.0,2,100.0,2,100.0,3.375,3.64,0.214,-8.466
+IN_VARI_FLARING_STAR_ALL,"All rows flagged in_vari_flaring_star = True inside 2,015 sample",145,145,0,0.0,0,0.0,0,0.0,2.242,4.484,1.145,-2.024
+UNCLASSIFIED_BEST_CLASS_NAN,All rows left unclassified (phot_variable_best_class = NaN),42,0,42,100.0,42,100.0,42,100.0,3.108,5.893,0.229,-5.204
+ENRICHED_240_ALL,Multi-archive enriched extreme-variable sample (240 targets),240,78,162,67.5,35,14.58,35,14.58,3.383,6.804,2.315,-1.767
+ENRICHED_240_NON_VSX,Enriched extreme variables absent from AAVSO VSX (72 targets),72,24,48,66.67,27,37.5,27,37.5,2.641,4.964,0.229,-5.159
+ENRICHED_240_NON_VSX_NEG_SKEW,Non-VSX extreme bursters/flares (skew_G < -1.5) in enriched 240,44,17,27,61.36,27,61.36,27,61.36,2.6,4.171,0.13,-7.403

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "66-Month Gaia DR4 EpochPhotometry and ZTF DR23 Discovery of a 5.1-Mag, 238-Day Achromatic Giant-Disk Occultation (DR4 4157697328037149440), Uncatalogued R CrB Carbon-Dust Stars, and Monster Ultracool M6-L0 Superflares Missed by gaiadr4.vari_flaring_star (AS-038)"
+message: "If you use these Gaia DR4 / ZTF extreme-variability catalogs, vari_flaring_star omission audits, 66-month epoch metrics, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-038/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-extreme-dippers-and-ultracool-flares"
