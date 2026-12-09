@@ -5,6 +5,8 @@
 **Paper URL:** `https://slopdealer.com/research/papers/as-038/`  
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 1 object is relabelled after a SIMBAD re-check; prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-038**: a multi-archive investigation of **2,015** extreme-amplitude `gaiadr4.vari_summary` transients (`240` enriched across `AllWISE`, `CatWISE2020`, `2MASS`, `eRASS1`, and `AAVSO VSX`; `72` uncatalogued non-VSX), combining **24 / 24 (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, live **IRSA ZTF DR23** multi-band monitoring (`2018-2025`), **ESA Gaia DR4 `15"` neighbor isolation audits**, **HEASARC/OpenAlex/arXiv novelty verification**, and **`30" x 30"` optical sky cutouts** (`12 / 12` Gold non-blank, `min pixel_std = 24.0`).
@@ -43,3 +45,13 @@ python verify_as038.py
 ```
 
 Expected result: `SUMMARY: 16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 3 objects with a specific SIMBAD type or at least five references: **1** is identified in the literature as a different kind of object, which offers a conventional explanation for the reported signal, and is now listed as under review; **2** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `5612186697150357120` | Gaia DR4 5612186697150357120 | 2MASS J07353433-2725242 | T Tauri star | 3 | **Under Review (Known Object).** The literature identifies this object as H-alpha emission T Tauri star in the CMa region (SIMBAD: 2MASS J07353433-2725242, 3 references). That prior classification offers a conventional explanation for the signal reported here. |
+| `1301178591640305408` | Gaia DR4 1301178591640305408 | 2MASS J16443963+2600128 | brown dwarf | 9 | Status unchanged. |
+| `3102576519414606464` | Gaia DR4 3102576519414606464 | 2MASS J06583439-0356456 | young stellar object candidate | 2 | Status unchanged. |
