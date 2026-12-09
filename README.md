@@ -7,6 +7,8 @@
 
 > **Correction notice (9 December 2026).** 1 object is relabelled after a SIMBAD re-check; prior designations are credited for 2 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-038**: a multi-archive investigation of **2,015** extreme-amplitude `gaiadr4.vari_summary` transients (`240` enriched across `AllWISE`, `CatWISE2020`, `2MASS`, `eRASS1`, and `AAVSO VSX`; `72` uncatalogued non-VSX), combining **24 / 24 (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, live **IRSA ZTF DR23** multi-band monitoring (`2018-2025`), **ESA Gaia DR4 `15"` neighbor isolation audits**, **HEASARC/OpenAlex/arXiv novelty verification**, and **`30" x 30"` optical sky cutouts** (`12 / 12` Gold non-blank, `min pixel_std = 24.0`).
@@ -55,3 +57,14 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `5612186697150357120` | Gaia DR4 5612186697150357120 | 2MASS J07353433-2725242 | T Tauri star | 3 | **Under Review (Known Object).** The literature identifies this object as H-alpha emission T Tauri star in the CMa region (SIMBAD: 2MASS J07353433-2725242, 3 references). That prior classification offers a conventional explanation for the signal reported here. |
 | `1301178591640305408` | Gaia DR4 1301178591640305408 | 2MASS J16443963+2600128 | brown dwarf | 9 | Status unchanged. |
 | `3102576519414606464` | Gaia DR4 3102576519414606464 | 2MASS J06583439-0356456 | young stellar object candidate | 2 | Status unchanged. |
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `3002178570789362432` | Gaia DR4 3002178570789362432 | ASASSN-V J063346.12-100650.1 | ASAS-SN variable stars | YSO | 0.06 |
+| `5881264852081787392` | Gaia DR4 5881264852081787392 | ASASSN-V J145923.94-561401.4 | ASAS-SN variable stars | ROT:; period 207.01 d | 1.62 |
