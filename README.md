@@ -11,6 +11,8 @@
 
 > **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 4 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data publication archive for Space Dealer Astronomy Study **AS-038**: a multi-archive investigation of **2,015** extreme-amplitude `gaiadr4.vari_summary` transients (`240` enriched across `AllWISE`, `CatWISE2020`, `2MASS`, `eRASS1`, and `AAVSO VSX`; `72` uncatalogued non-VSX), combining **24 / 24 (`100%`) live 66-month ESA Gaia DR4 Cloud-Parquet `EpochPhotometry` light curves**, live **IRSA ZTF DR23** multi-band monitoring (`2018-2025`), **ESA Gaia DR4 `15"` neighbor isolation audits**, **HEASARC/OpenAlex/arXiv novelty verification**, and **`30" x 30"` optical sky cutouts** (`12 / 12` Gold non-blank, `min pixel_std = 24.0`).
@@ -70,6 +72,17 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 |---|---|---|---|---|---|
 | `3002178570789362432` | Gaia DR4 3002178570789362432 | ASASSN-V J063346.12-100650.1 | ASAS-SN variable stars | YSO | 0.06 |
 | `5881264852081787392` | Gaia DR4 5881264852081787392 | ASASSN-V J145923.94-561401.4 | ASAS-SN variable stars | ROT:; period 207.01 d | 1.62 |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 4 objects of this study are affected: for **4** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `3002178570789362432` | Gaia DR4 3002178570789362432 | Unchanged: Under Review (Known Object) | Listed in ASAS-SN as ASASSN-V J063346.12-100650.1 (young stellar object); its absolute magnitude is 7 to 10 mag too faint for an R CrB star, and the R CrB label came from the Gaia classifier, not a spectrum. A TESS eclipsing binary is catalogued at this position (Kostov et al. 2025, ApJS 279, 50; match at 0.0 arcsec). The eclipses may come from this star or from a neighbour in the same TESS pixel. |
+| `5881264852081787392` | Gaia DR4 5881264852081787392 | Unchanged: Under Review (Known Object) | Listed in ASAS-SN as ASASSN-V J145923.94-561401.4 (possible rotational variable, 207 d); its absolute magnitude lies on the main sequence and three Gaia sources lie within 4 arcsec. 3 neighbouring Gaia sources lie within 4 arcsec (the closest 2.6 arcsec away, 2.31 mag fainter), close enough for blended light to affect this object's photometry. |
+| `5924617526084961920` | Gaia DR4 5924617526084961920 | Unchanged: Gold Discovery | A neighbouring Gaia source lies 2.87 arcsec away (0.69 mag fainter), close enough for blended light to affect this object's photometry. |
+| `5993821788685714944` | Gaia DR4 5993821788685714944 | Unchanged: Gold Discovery | Listed as a co-moving young member of the Sco-Cen OB association (A&A 677, A59, 2023); its dusty fade is our finding. The eRASS1 detection likelihood is 7.4, below the reliability floor of 8, and no other X-ray catalogue confirms it, so the X-ray detection is not secure. |
 
 ## Acknowledgements
 
