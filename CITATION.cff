@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "66-Month Gaia DR4 EpochPhotometry and ZTF DR23 Discovery of a 5.1-Mag, 238-Day Achromatic Giant-Disk Occultation (DR4 4157697328037149440), Uncatalogued R CrB Carbon-Dust Stars, and Monster Ultracool M6-L0 Superflares Missed by gaiadr4.vari_flaring_star (AS-038)"
+title: "Gaia DR4 Epoch Photometry and ZTF Light Curves of Deep Fades and Ultracool-Dwarf Flare Candidates Absent from the Gaia Flaring-Star Table (AS-038)"
 message: "If you use these Gaia DR4 / ZTF extreme-variability catalogs, vari_flaring_star omission audits, 66-month epoch metrics, or verification scripts, please cite this study."
 type: dataset
 authors:
