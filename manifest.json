@@ -35,7 +35,7 @@
     },
     {
       "path": "README.md",
-      "bytes": 5819,
+      "bytes": 7902,
       "sha256": "83924c9fca50acb6454b219c2959acd77193147d9437ad41f10c7cdcd1a32f04"
     },
     {
@@ -60,8 +60,8 @@
     },
     {
       "path": "verify_as038.py",
-      "bytes": 15089,
-      "sha256": "5cfc55d0c484c8a3b2622f5be7a65a15d00a36916257716ebcceb71e9887a6d3"
+      "bytes": 15165,
+      "sha256": "c4128d329f44bc2bbf77a4dea033b18d37ac36e85b62a6f985a73b2b3f6f8ee7"
     }
   ]
 }
