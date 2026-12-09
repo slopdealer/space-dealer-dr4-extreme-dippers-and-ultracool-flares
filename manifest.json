@@ -5,13 +5,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2927,
-      "sha256": "72029c9155dec113ff3f5409a53dcf6b1467a36e1c3df01b21b37fdf96a2f69d"
+      "bytes": 1814,
+      "sha256": "5587b8f5f566836a1ae094a37dedb2501838bf3bc44e488c71d7c2239e300923"
     },
     {
       "path": "CITATION.cff",
       "bytes": 724,
-      "sha256": "fbf153f036bb98efd407cb6fb67a19475dfe183e71e89faad2d286e3663c71b3"
+      "sha256": "bbb50a49b47fb365d8838a9bdb4d6380998ce3a0a12036ed8f076edb22bd8262"
     },
     {
       "path": "figures/fig1_extreme_vari_map_and_color_tracks.png",
