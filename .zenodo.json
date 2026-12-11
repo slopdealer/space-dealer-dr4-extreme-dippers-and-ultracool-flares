@@ -1,7 +1,7 @@
 {
   "title": "Gaia DR4 Epoch Photometry and ZTF Light Curves of Deep Fades and Ultracool-Dwarf Flare Candidates Absent from the Gaia Flaring-Star Table (AS-038)",
   "upload_type": "dataset",
-  "description": "Gaia DR4 epoch photometry and ZTF light curves of 24 extreme variables from a 2,015-star Gaia DR4 census show deep, months-long fades and large brightenings. They include a K star at 658 pc that faded below the survey limits (by at least 4.7 magnitudes) for about 238 days, young stars with dusty fades, two X-ray sources with dwarf-nova-like outbursts, and flare candidates on three known M6 to L0 dwarfs within 175 pc that Gaia's flaring-star table does not list, each resting on one to four Gaia transits. The bright star first reported as a new R Coronae Borealis star is a known ASAS-SN young-star variable and is far too faint for that class. Version 1.1.0 (2026-12-09) carries the revised title and summary, a correction notice with cross-references to earlier work and a table of objects relabelled or annotated after standard checks. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-038/",
+  "description": "Gaia DR4 epoch photometry and ZTF light curves of 24 extreme variables from a 2,015-star Gaia DR4 census show deep, months-long fades and large brightenings. They include a K star at 658 pc that faded below the survey limits (by at least 4.7 magnitudes) for about 238 days, young stars with dusty fades, two X-ray sources with dwarf-nova-like outbursts, and flare candidates on three known M6 to L0 dwarfs within 175 pc that Gaia's flaring-star table does not list, each resting on one to four Gaia transits. The bright star first reported as a new R Coronae Borealis star is a known ASAS-SN young-star variable and is far too faint for that class. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 3 objects get a correction or a credit to earlier catalogue entries, with their status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-038/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -30,5 +30,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }

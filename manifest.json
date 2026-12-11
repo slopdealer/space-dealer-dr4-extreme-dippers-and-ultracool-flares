@@ -5,13 +5,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1814,
-      "sha256": "5587b8f5f566836a1ae094a37dedb2501838bf3bc44e488c71d7c2239e300923"
+      "bytes": 1776,
+      "sha256": "51034211b1cfef2ce1161cf8f43496a1bb53ed912755834e932de91924e4abb1"
     },
     {
       "path": "CITATION.cff",
       "bytes": 724,
-      "sha256": "bbb50a49b47fb365d8838a9bdb4d6380998ce3a0a12036ed8f076edb22bd8262"
+      "sha256": "c3634a46b958a9ad4833ce2b39eb726e29b48b1cb2c24192df17856d8e058161"
     },
     {
       "path": "figures/fig1_extreme_vari_map_and_color_tracks.png",
@@ -35,8 +35,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 12863,
-      "sha256": "8a9d173422aca50a3c4457886bb952a486cd5f4e7669ab74ab68b2ddc6408a7c"
+      "bytes": 14509,
+      "sha256": "61ec3f8138e2f5faa4b7ac0e79502ade49914a65124a2596ea35ec704a60ba8c"
     },
     {
       "path": "tables/as038_extreme_vari_enriched_240.csv",
