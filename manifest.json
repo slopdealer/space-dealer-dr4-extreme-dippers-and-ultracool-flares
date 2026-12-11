@@ -5,13 +5,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1776,
-      "sha256": "51034211b1cfef2ce1161cf8f43496a1bb53ed912755834e932de91924e4abb1"
+      "bytes": 1768,
+      "sha256": "488a3418bc8e3dd47baf36e807dca556039af18ea79e4f0d31d7addb76e5f044"
     },
     {
       "path": "CITATION.cff",
       "bytes": 724,
-      "sha256": "c3634a46b958a9ad4833ce2b39eb726e29b48b1cb2c24192df17856d8e058161"
+      "sha256": "d21f77cfa4e8ced4235f2e6b41cd8bf6d8173e19873fcfa2262e46521c0c9670"
     },
     {
       "path": "figures/fig1_extreme_vari_map_and_color_tracks.png",
@@ -36,7 +36,7 @@
     {
       "path": "README.md",
       "bytes": 14509,
-      "sha256": "61ec3f8138e2f5faa4b7ac0e79502ade49914a65124a2596ea35ec704a60ba8c"
+      "sha256": "6fcffcb3899f50fc3226209a7250da552f76b8a53ed36ef1883b0ab216e0a83e"
     },
     {
       "path": "tables/as038_extreme_vari_enriched_240.csv",
@@ -62,6 +62,11 @@
       "path": "verify_as038.py",
       "bytes": 15165,
       "sha256": "c4128d329f44bc2bbf77a4dea033b18d37ac36e85b62a6f985a73b2b3f6f8ee7"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 617,
+      "sha256": "76d3e9c8f6e4b2a9b7f3cfdb33dd046d069f7a1598bd507fb29809258b808528"
     }
   ]
 }
